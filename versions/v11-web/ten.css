@@ -1,0 +1,68 @@
+body main.home{gap:9px;padding:12px 4% 16px}
+.top10{display:flex;align-items:center;gap:9px;width:100%}
+body main .top10 button:not(.point){display:flex;align-items:center;justify-content:center;gap:7px;font-size:clamp(12px,3.5vw,17px);background:#0b1958;border-radius:32px;width:auto;flex:1}
+body main .top10 button:first-child{min-width:0;text-align:left}
+.top10 button span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.top10 .crest{margin:0;width:36px;height:36px;flex:none}
+.brand10{width:100%;background:radial-gradient(ellipse,#4c7ee799,transparent 68%)}
+.brand10 .crest{width:min(46vw,22vh,208px);margin:0 auto;filter:drop-shadow(0 6px 9px #080e4f)}
+.brand10 h1{font:1000 clamp(26px,4.7vh,46px)/1.05 system-ui;letter-spacing:.09em;color:#ffdc6e}
+body main.splash .crest{width:min(83vw,43vh,410px)}
+body main.splash{padding-top:6vh}
+body main .launch10:not(.point){min-height:10vh;background:linear-gradient(#21965a,#09613d);font-size:clamp(15px,4.4vw,21px)}
+body main.home .row8 button:not(.point){font-size:clamp(12px,3.5vw,17px);min-height:8vh}
+.home .row8 strong{font-size:1.12em}
+body main.home .soon{min-height:36px;box-shadow:none;font-size:13px}
+.token10{display:block;background:radial-gradient(circle,#234d9d,#03102b);border:2px solid #ffcd5a;box-shadow:0 3px 7px #03082e99}
+.token10.royal10{background:radial-gradient(circle,#78541b,#03102b)}
+.match .board .point i .crest{width:100%;height:100%;margin:0;position:absolute;inset:0}
+.match .board .lion i{width:84%;position:relative;background:none}
+.match .board .lion i .token10{border:3px solid #ffd050}
+.match .board .army i .token10{border:2px solid #fff;box-shadow:0 0 0 2px #cc2047}
+.match .board .army i b{z-index:2}
+.match .board .point.army i{position:relative;background:none;border:none;box-shadow:none;width:76%;clip-path:none;border-radius:50%}
+.match .board .point.chosen i{box-shadow:0 0 0 6px #00d9b5}
+.demo10{width:min(72vw,33vh,340px);pointer-events:none}
+.demo10.match .board{width:100%;margin:auto}
+.demo10 .point.army i b{font-size:11px}
+main.boards{justify-content:flex-start;gap:12px}
+.catalog10,.medals10{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:100%;padding-bottom:10px}
+body main .catalog10 button:not(.point){font-size:clamp(12px,3.4vw,16px);overflow-wrap:anywhere}
+.catalog10 .crest,.swatch10{width:min(18vw,80px);margin:3px auto 7px}
+.swatch10{display:block;aspect-ratio:1;border-radius:14px;border:2px solid var(--ink);background:linear-gradient(45deg,transparent 48%,var(--ink) 49% 51%,transparent 52%),linear-gradient(-45deg,transparent 48%,var(--ink) 49% 51%,transparent 52%),var(--field)}
+.medals10{grid-template-columns:repeat(2,1fr)}
+.card10,.medals10 div{display:grid;place-items:center;gap:14px;background:#0d1c5b;border:1px solid #6986f9;border-radius:18px;padding:16px;width:100%}
+main.chest{justify-content:center;gap:24px}
+.chest .card10{padding:36px 14px}
+main.profile .icons8 button:first-child{grid-column:auto}
+.profile .icons8{max-height:26vh;overflow:auto;padding:6px}
+.profile .icons8 .crest{width:6vh;display:inline-block}
+.profile button:disabled{color:#c6d6ff!important}
+main.history .ladder article button:not(.point){min-height:36px;font-size:14px}
+.replay .board{pointer-events:none}
+.replay .board .point{pointer-events:none}
+.match .board .lion i img.crest{display:block;object-fit:contain}
+body main .catalog10 button:not(.point){min-height:95px}
+.catalog10{max-height:34vh;overflow-y:auto;overscroll-behavior:contain;padding:5px}
+.home .launch10 .coin{display:inline-grid}
+.card10 button:disabled{cursor:default}
+.reveal10 .crest{width:10vh}
+@media(prefers-reduced-motion:no-preference){.reveal10 .crest,.win9 .crest{animation:reward10 .65s ease-out}@keyframes reward10{from{opacity:.2;transform:scale(.3) rotate(-35deg)}70%{transform:scale(1.14)}}}
+@media(max-height:700px){.brand10 .crest{width:16vh}body main.home{gap:7px}.home nav{padding-bottom:4px}body main.home button:not(.point){padding-block:5px}.brand10 h1{font-size:24px}}
+.theme6{--field:repeating-linear-gradient(0deg,#ffffff09 0 2px,transparent 2px 8px),radial-gradient(ellipse at 25% 25%,#144b84,#0b142e);--ink:#8bf2ff}
+.theme7{--field:repeating-linear-gradient(17deg,#ffffff09 0 2px,transparent 2px 9px),radial-gradient(ellipse at 75% 25%,#88541e,#0b142e);--ink:#ffdb76}
+.theme8{--field:repeating-linear-gradient(34deg,#ffffff09 0 2px,transparent 2px 10px),radial-gradient(ellipse at 25% 25%,#02636e,#0b142e);--ink:#9effcc}
+.theme9{--field:repeating-linear-gradient(51deg,#ffffff09 0 2px,transparent 2px 11px),radial-gradient(ellipse at 75% 25%,#863e69,#0b142e);--ink:#ffcfef}
+.theme10{--field:repeating-linear-gradient(68deg,#ffffff09 0 2px,transparent 2px 12px),radial-gradient(ellipse at 25% 25%,#1d5f3d,#0b142e);--ink:#8bf2ff}
+.theme11{--field:repeating-linear-gradient(85deg,#ffffff09 0 2px,transparent 2px 13px),radial-gradient(ellipse at 75% 25%,#334fbe,#0b142e);--ink:#ffdb76}
+.theme12{--field:repeating-linear-gradient(102deg,#ffffff09 0 2px,transparent 2px 14px),radial-gradient(ellipse at 25% 25%,#903e2f,#0b142e);--ink:#9effcc}
+.theme13{--field:repeating-linear-gradient(119deg,#ffffff09 0 2px,transparent 2px 15px),radial-gradient(ellipse at 75% 25%,#47607b,#0b142e);--ink:#ffcfef}
+.theme14{--field:repeating-linear-gradient(136deg,#ffffff09 0 2px,transparent 2px 16px),radial-gradient(ellipse at 25% 25%,#59670a,#0b142e);--ink:#8bf2ff}
+.theme15{--field:repeating-linear-gradient(153deg,#ffffff09 0 2px,transparent 2px 17px),radial-gradient(ellipse at 75% 25%,#143699,#0b142e);--ink:#ffdb76}
+.theme16{--field:repeating-linear-gradient(170deg,#ffffff09 0 2px,transparent 2px 18px),radial-gradient(ellipse at 25% 25%,#6129aa,#0b142e);--ink:#9effcc}
+
+/* Media-safe placeholders for the omitted animal sheets. */
+.token10{position:relative;display:inline-grid;place-items:center;color:#fff;font-weight:900;font-size:1.25em;text-shadow:0 1px 3px #000}
+.token10::after{content:"A"}
+.token10[data-side="sheep"]::after{content:"S"}
+.token10[data-side="sheep"]{background:radial-gradient(circle,#7a3d3d,#311b35)}

@@ -2,9 +2,21 @@
 
 A local, offline strategy board game by **Habib ur Rahman**, under Future Wala. I wanted to bring a traditional lion-versus-army board game into a phone-friendly format, so the focus is on the tactical rules and playing without an internet connection.
 
-## About this source snapshot
+## Versions
 
-This repository contains the editable web gameplay reference from **Azmari V7** (HTML, CSS and JavaScript). It runs in a browser and was designed to be embedded in an Android WebView. V8, the later redesign, is not included here. The Android wrapper, application signing configuration and APK build system were not available in the reference archive; this is not a complete Android build project.
+| Version | Status |
+| --- | --- |
+| [V11 web source](versions/v11-web/) | Latest recovered plaintext web assets from the V11 Play release-candidate bundle. New AI search, progression, cosmetics and local-first interface; media-safe browser edition. |
+| V10 | Expanded animal/board unlock system, reward chest, achievements, replay and shop. Android source is not separately archived here. |
+| V9 | Sheep naming, updated screens and animal cosmetics. Android source is not separately archived here. |
+| V8 | Blue/gold UI redesign. Android source is not separately archived here. |
+| [V7 web source](assets/) | Original editable web gameplay reference, preserved byte-for-byte from the earlier public snapshot. |
+
+**Start with [the V11 README](versions/v11-web/README.md)** for running the latest available source. The native Android wrapper, private signing configuration and full Android build system remain outside this repository. The latest Android handoff includes V11 APK and Play AAB, but neither binary is published here; this repository is not a complete Android build project.
+
+## Original V7 documentation
+
+The original V7 web edition runs in a browser and was designed to be embedded in an Android WebView. The following gameplay and layout notes refer to V7.
 
 ## Gameplay
 
